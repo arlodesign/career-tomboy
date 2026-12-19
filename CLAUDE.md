@@ -14,6 +14,13 @@ pnpm build      # Run favicon prebuild + compile to dist/
 pnpm preview    # Serve production build locally
 ```
 
+The project pins Node 22 in `.node-version`. The default `node` in the agent's shell may not match it, so run these commands through fnm:
+
+```bash
+fnm exec --using=.node-version -- pnpm dev
+fnm exec --using=.node-version -- pnpm build
+```
+
 No test suite exists. The prebuild step (`scripts/generate-favicons.mjs`) runs automatically before `pnpm build`.
 
 ## Environment
