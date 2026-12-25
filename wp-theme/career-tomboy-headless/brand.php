@@ -33,12 +33,13 @@ add_action( 'admin_enqueue_scripts', function ( $hook ) {
 function ct_render_brand_page() {
     $base = get_stylesheet_directory_uri() . '/brand';
 
-    $variants = [ 'black' => 'Black', 'strawberry' => 'Strawberry', 'papaya' => 'Papaya', 'plum' => 'Plum', 'lime' => 'Lime', 'grayscale' => 'Grayscale' ];
+    $variants = [ 'black' => 'Black', 'strawberry' => 'Strawberry', 'papaya' => 'Papaya', 'pumpkin' => 'Pumpkin', 'plum' => 'Plum', 'lime' => 'Lime', 'grayscale' => 'Grayscale' ];
     $logos    = [ 'logo' => 'Main logo', 'alt' => 'Alternate logo (ct monogram)' ];
 
     $palette = [
-        'Core'       => [ 'CT Black' => '#1f0760','White' => '#fef1db', 'Blue (accent)' => '#3f3bda' ],
+        'Core'       => [ 'CT Black' => '#1f0760', 'White' => '#fef1db', 'Blue (accent)' => '#3f3bda' ],
         'Papaya'     => [ 'Papaya' => '#fe9f90', 'Tint' => '#ffd6c6', 'Overprint' => '#1f0540' ],
+        'Pumpkin'    => [ 'Pumpkin' => '#e1af62', 'Tint' => '#f5ddb7', 'Overprint' => '#1b052b' ],
         'Lime'       => [ 'Lime' => '#9fd96f', 'Tint' => '#e2e9bb', 'Overprint' => '#140531' ],
         'Plum'       => [ 'Plum' => '#da89c8', 'Tint' => '#f4d1d5', 'Overprint' => '#1b0458' ],
         'Strawberry' => [ 'Strawberry' => '#ff4959', 'Tint' => '#ffbeb4', 'Overprint' => '#1e0228' ],
